@@ -1,0 +1,7 @@
+{
+  "source_url": null,
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "chunk_size": 800,
+  "overlap": 150,
+  "num_chunks": 1537
+}
